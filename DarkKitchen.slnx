@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DarkKitchen.Datos/DarkKitchen.Datos.csproj" />
+  <Project Path="DarkKitchen.Negocio/DarkKitchen.Negocio.csproj" />
+  <Project Path="DarkKitchen.WinForms/DarkKitchen.WinForms.csproj" />
+</Solution>

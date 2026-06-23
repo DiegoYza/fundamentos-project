@@ -1,0 +1,27 @@
+# Archivos de compilación
+bin/
+obj/
+Debug/
+
+# Archivos de Visual Studio
+.vs/
+.vscode/
+*.sln.user
+*.csproj.user
+*.suo
+*.vsconfig
+
+# Archivos de usuario
+*.user
+
+# Carpetas de build
+BuildHost-net472/
+BuildHost-netcore/
+
+# Archivos de runtime
+runtimes/
+
+# Otros
+.DS_Store
+Thumbs.db
+*.log

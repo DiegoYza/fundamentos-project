@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet --version)",
+      "Bash(dotnet --list-sdks)",
+      "Bash(dotnet new *)",
+      "Bash(dotnet sln *)",
+      "Bash(dotnet add *)",
+      "Bash(dotnet build *)",
+      "Bash(dotnet remove *)",
+      "Bash(dotnet run *)",
+      "Bash(dotnet build-server *)",
+      "PowerShell(Get-Process *)",
+      "PowerShell(Get-Service *)",
+      "Bash(dotnet tool *)",
+      "PowerShell(sqlcmd -S \"localhost\\\\SQLEXPRESS\" -d DarkKitchenDB -E -Q $q)",
+      "Bash(Select-Object -Last 30)",
+      "PowerShell(dotnet build *)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(gh auth *)"
+    ]
+  }
+}
